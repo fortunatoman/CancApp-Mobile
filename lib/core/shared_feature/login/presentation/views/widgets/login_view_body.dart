@@ -26,7 +26,6 @@ class LoginViewBody extends StatelessWidget {
             ),
           ),
           const LoginForm(),
-          const VerticalSpacer(5),
           AuthPromptButton(
             promptText: S.of(context).notHaveAccount,
             actionText: S.of(context).signUp,
